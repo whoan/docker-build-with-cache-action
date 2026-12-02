@@ -1,4 +1,4 @@
-FROM docker:29.10.0
+FROM docker:29.10.1
 
 LABEL "maintainer"="whoan <juaneabadie@gmail.com>"
 LABEL "repository"="https://github.com/whoan/docker-build-with-cache-action"
